@@ -1,21 +1,5 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T16:28:12.189Z",
-  "seats": {
-    "scorpio": {
-      "name": "天蝎座",
-      "productName": "ScorpioDeck",
-      "version": "0.0.1",
-      "installer": {
-        "url": "https://github.com/yhyl2026/starlink-seats/releases/download/scorpio-v0.0.1/ScorpioDeck-Setup-0.0.1.exe",
-        "mirrors": [
-          "https://ghproxy.net/https://github.com/yhyl2026/starlink-seats/releases/download/scorpio-v0.0.1/ScorpioDeck-Setup-0.0.1.exe"
-        ],
-        "size": 20000,
-        "sha256": "881f0927038f5e79dc6a857772c084c6ec0385fffd3988cb5048708b21019083"
-      },
-      "notes": "发布脚本自测（占位，稍后删除）",
-      "publishedAt": "2026-12-31"
-    }
-  }
+  "updatedAt": "2026-12-31T16:28:59.047Z",
+  "seats": {}
 }
