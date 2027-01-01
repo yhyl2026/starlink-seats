@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T03:42:01.880Z",
+  "updatedAt": "2027-01-01T09:48:29.833Z",
   "seats": {
     "scorpio": {
       "name": "天蝎座",
@@ -16,6 +16,32 @@
       },
       "notes": "天蝎座 0.4.0",
       "publishedAt": "2026-12-31"
+    }
+  },
+  "market": {
+    "frame": {
+      "name": "帧驭",
+      "product": "MotionHarness",
+      "author": "MotionHarness",
+      "tag": "动效",
+      "summary": "Agent 做动效、人做精修：动效工程 + 时间线 Studio，本地运行，可导出 MP4 / ProRes / GIF",
+      "license": "GPL-3.0",
+      "repo": "MotionHarness/motionharness",
+      "kind": "zip",
+      "version": "0.5.1",
+      "size": 37161073,
+      "sha256": "998a0c9620c6278161e781e6d9feb0a786278931bfe2352e0f79ff01e291a47f",
+      "url": "https://github.com/MotionHarness/motionharness/releases/download/v0.5.1/motionharness-0.5.1-win32-x64.zip",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/MotionHarness/motionharness/releases/download/v0.5.1/motionharness-0.5.1-win32-x64.zip",
+        "https://ghproxy.net/https://github.com/MotionHarness/motionharness/releases/download/v0.5.1/motionharness-0.5.1-win32-x64.zip"
+      ],
+      "exe": "MotionHarness.exe",
+      "launch": [
+        "studio",
+        "home"
+      ],
+      "publishedAt": "2027-01-01"
     }
   }
 }
