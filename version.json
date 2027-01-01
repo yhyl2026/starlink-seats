@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T09:48:29.833Z",
+  "updatedAt": "2027-01-01T10:03:44.178Z",
   "seats": {
     "scorpio": {
       "name": "天蝎座",
@@ -26,6 +26,7 @@
       "tag": "动效",
       "summary": "Agent 做动效、人做精修：动效工程 + 时间线 Studio，本地运行，可导出 MP4 / ProRes / GIF",
       "license": "GPL-3.0",
+      "homepage": "https://motionharness.top/",
       "repo": "MotionHarness/motionharness",
       "kind": "zip",
       "version": "0.5.1",
